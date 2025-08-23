@@ -12,19 +12,22 @@ About Me
 ============
 Hi, I'm Luan!
 
-I am currently a [CIMES](https://cimes.princeton.edu/) postdoctoral researcher at Princeton University, working with the [FV3](https://www.gfdl.noaa.gov/fv3/) team at the [Geophysical Fluid Dynamics Laboratory](https://www.gfdl.noaa.gov/). 
-My current focus is on enhancing FV3's numerical algorithms under the supervision of Dr. [Lucas Harris](https://www.gfdl.noaa.gov/lucas-harris-homepage/) and Dr. [Joseph Mouallem](https://www.gfdl.noaa.gov/joseph-mouallem/).
+I am currently a postdoctoral researcher at the [Institute of Mathematical and Computer Sciences (ICMC)](https://www.icmc.usp.br/) of the [University of São Paulo (USP)](https://www.usp.br), in São Carlos, Brazil, under the supervision of [Prof. Fabrício Simeoni de Sousa](https://sites.google.com/icmc.usp.br/fssousa/home).
 
-I hold a Ph.D. in Applied Mathematics from the [Institute of Mathematics and Statistics](https://www.ime.usp.br/) at the [University of São Paulo](https://www.usp.br), under the supervision of Prof. Dr. [Pedro Peixoto](https://www.ime.usp.br/~pedrosp/).
+Previously, I was a [CIMES](https://cimes.princeton.edu/) postdoctoral research associate at [Princeton University](https://www.princeton.edu/), working with the [FV3](https://www.gfdl.noaa.gov/fv3/) team at the [NOAA Geophysical Fluid Dynamics Laboratory](https://www.gfdl.noaa.gov/), under the supervision of [Dr. Lucas Harris](https://www.gfdl.noaa.gov/lucas-harris-homepage/) and [Dr. Joseph Mouallem](https://sites.google.com/view/joseph-mouallem/home).
 
-You can reach me at <a href="mailto:ls9640@princeton.edu">ls9640@princeton.edu</a>.
+I hold a Ph.D. in Applied Mathematics from the [Institute of Mathematics and Statistics (IME)](https://www.ime.usp.br/) at USP, where I worked under the supervision of [Prof. Pedro da Silva Peixoto](https://www.ime.usp.br/~pedrosp/).
+
+You can reach me at <a href="mailto:your_email_here">luanfsantos14@gmail.com</a>.
 
 ---
 
 Research Interests
 ============
-My research focuses on the development of numerical methods for partial differential equations, particularly in the context of global atmospheric modeling.
-I work on finite-volume and finite-difference schemes, the development of spherical computational grids, and strategies to mitigate grid imprinting.
+- Development and analysis of numerical methods for PDEs, with emphasis on accuracy and efficient implementation in parallel computing.
 
+- Computational grids for geophysical flows, including cubed-sphere, spherical Voronoi, and locally refined meshes.
+
+- Scientific applications in atmospheric modeling and reservoir simulation.
 
 ---
