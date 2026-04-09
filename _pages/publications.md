@@ -23,8 +23,15 @@ author_profile: true
 -->
 
 
-### Published Papers
+### Publications
 <ol reversed>
+  <li> A new high-order finite-volume advection scheme on spherical Voronoi grids and a comparative study in a mimetic finite-volume moist shallow-water model, <em>submitted</em> (2026)
+    <ul>
+    <li>Authors: Luan F. Santos, Jeferson B. Granjeiro and Pedro S. Peixoto</li>
+    <li>Preprint: <a href="https://doi.org/10.48550/arXiv.2604.07103">10.48550/arXiv.2604.07103</a></li>
+    </ul>
+  </li>
+
   <li> Analysis of finite-volume transport schemes on cubed-sphere grids and an accurate scheme for divergent winds, <em>Journal of Computational Physics</em> (2024)
     <ul>
     <li> Authors: Luan Santos, Joseph Mouallem and Pedro Peixoto</li>
@@ -39,7 +46,6 @@ author_profile: true
     <li> DOI: <a href="https://doi.org/10.5194/gmd-14-6919-2021">10.5194/gmd-14-6919-2021 </a></li>
     </ul>
   </li>
-
 </ol>
 
 ### Thesis and Dissertations
