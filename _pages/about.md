@@ -24,8 +24,11 @@ You can reach me at <a href="mailto:your_email_here">luanfsantos14@gmail.com</a>
 
 Research Interests
 ============
-- Development and analysis of numerical methods for PDEs and their efficient implementation in parallel computing.
 
-- Finite volume methods and computational grids for geophysical flows, including cubed-sphere, spherical Voronoi, and locally refined meshes, with applications in atmospheric modeling.
+- Development and analysis of numerical methods for PDEs and their efficient parallel implementation.
+
+- Finite volume methods and computational grids for geophysical fluid dynamics, including cubed-sphere, spherical Voronoi, and locally refined meshes, with applications in atmospheric modeling.
+
+- Domain decomposition multiscale methods for flow simulations in porous media, including their use as preconditioners.
 
 ---
