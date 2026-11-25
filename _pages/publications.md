@@ -32,9 +32,10 @@ author_profile: true
     </ul>
   </li>
 
-  <li> A new high-order finite-volume advection scheme on spherical Voronoi grids and a comparative study in a mimetic finite-volume moist shallow-water model, <em>in review</em> (2026)
+  <li> A new high-order finite-volume advection scheme on spherical Voronoi grids and a comparative study in a mimetic finite-volume moist shallow-water model, <em>Monthly Weather Review</em> (2026)
     <ul>
     <li>Authors: Luan F. Santos, Jeferson B. Granjeiro and Pedro S. Peixoto</li>
+    <li> DOI: <a href="https://doi.org/10.1175/MWR-D-26-0069.1">10.1175/MWR-D-26-0069.1</a></li>
     <li>Preprint: <a href="https://doi.org/10.48550/arXiv.2604.07103">10.48550/arXiv.2604.07103</a></li>
     </ul>
   </li>
@@ -42,15 +43,15 @@ author_profile: true
   <li> Analysis of finite-volume transport schemes on cubed-sphere grids and an accurate scheme for divergent winds, <em>Journal of Computational Physics</em> (2024)
     <ul>
     <li> Authors: Luan F. Santos, Joseph Mouallem and Pedro S. Peixoto</li>
-    <li> DOI: <a href="https://doi.org/10.1016/j.jcp.2024.113618">10.1016/j.jcp.2024.113618 </a></li>
-    <li> Preprint DOI: <a href="http://dx.doi.org/10.2139/ssrn.4866660">10.2139/ssrn.4866660 </a></li>
+    <li> DOI: <a href="https://doi.org/10.1016/j.jcp.2024.113618">10.1016/j.jcp.2024.113618</a></li>
+    <li> Preprint DOI: <a href="http://dx.doi.org/10.2139/ssrn.4866660">10.2139/ssrn.4866660</a></li>
     </ul>
   </li>
 
   <li>  Topography-based local spherical Voronoi grid refinement on classical and moist shallow-water finite-volume models,  <em>Geoscientific Model Development</em> (2021)
     <ul>
     <li> Authors: Luan F. Santos and Pedro S. Peixoto</li>
-    <li> DOI: <a href="https://doi.org/10.5194/gmd-14-6919-2021">10.5194/gmd-14-6919-2021 </a></li>
+    <li> DOI: <a href="https://doi.org/10.5194/gmd-14-6919-2021">10.5194/gmd-14-6919-2021</a></li>
     </ul>
   </li>
 </ol>
