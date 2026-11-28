@@ -8,9 +8,9 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Luan F. Santos"
+title                    : "Luan da Fonseca Santos"
 title_separator          : "-"
-name                     : &name "Luan F. Santos"
+name                     : &name "Luan da Fonseca Santos"
 description              : &description "Ph.D. in Applied Mathematics"
 url                      : https://luanfs.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -22,7 +22,7 @@ repository               : "luanfs/luanfs.github.io"
 author:
   # Biographic information
   avatar           : "profile2.png"
-  name             : "Luan F. Santos"
+  name             : "Luan da Fonseca Santos"
   pronouns         : # example: "she/her"  
   bio              : "Postdoctoral researcher"
   location         : "São Carlos, SP, Brazil"
@@ -38,7 +38,7 @@ author:
   orcid            : "https://orcid.org/0000-0001-9084-6170"
   semantic         : # URL
   #pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : "https://www.researchgate.net/profile/Luan-F-Santos" # URL
+  researchgate     : "https://www.researchgate.net/profile/Luan-Da-Fonseca-Santos" # URL
 
   # Repositories and software development
   bitbucket        : # Username - Update with your username on the site
@@ -58,7 +58,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : luan-f-santos-b59a95168/ # Username
+  linkedin         : luan-da-fonseca-santos-b59a95168/ # Username
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
