@@ -44,7 +44,7 @@ author_profile: true
     <ul>
     <li> Authors: Luan F. Santos, Joseph Mouallem and Pedro S. Peixoto</li>
     <li> DOI: <a href="https://doi.org/10.1016/j.jcp.2024.113618">10.1016/j.jcp.2024.113618</a></li>
-    <li> Preprint DOI: <a href="http://dx.doi.org/10.2139/ssrn.4866660">10.2139/ssrn.4866660</a></li>
+    <li> Preprint: <a href="http://dx.doi.org/10.2139/ssrn.4866660">10.2139/ssrn.4866660</a></li>
     </ul>
   </li>
 
